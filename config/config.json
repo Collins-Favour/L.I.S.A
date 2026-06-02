@@ -1,0 +1,22 @@
+{
+  "wake_word": "lisa",
+  "location": "Seattle, WA",
+  "voice": {
+    "gender": "female",
+    "language": "en_US",
+    "rate": 175,
+    "volume": 1.0
+  },
+  "speech": {
+    "vosk_model_path": "models\\vosk-model-small-en-us-0.15"
+  },
+  "news_feeds": [
+    "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en",
+    "https://feeds.reuters.com/reuters/topNews"
+  ],
+  "apps": {
+    "chrome": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "notepad": "notepad.exe",
+    "calculator": "calc.exe"
+  }
+}
